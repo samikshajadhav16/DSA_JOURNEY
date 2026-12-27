@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/samikshajadhav16/DSA_JOURNEY/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/samikshajadhav16/DSA_JOURNEY/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3498-reverse-degree-of-a-string](https://github.com/samikshajadhav16/DSA_JOURNEY/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/samikshajadhav16/DSA_JOURNEY/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/samikshajadhav16/DSA_JOURNEY/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/samikshajadhav16/DSA_JOURNEY/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3870-count-commas-in-range](https://github.com/samikshajadhav16/DSA_JOURNEY/tree/master/3870-count-commas-in-range) |
+| [3894-traffic-signal-color](https://github.com/samikshajadhav16/DSA_JOURNEY/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -393,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/samikshajadhav16/DSA_JOURNEY/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/samikshajadhav16/DSA_JOURNEY/tree/master/3498-reverse-degree-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/samikshajadhav16/DSA_JOURNEY/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/samikshajadhav16/DSA_JOURNEY/tree/master/3894-traffic-signal-color) |
 ## Bracket Sequences
 |  |
 | ------- |
